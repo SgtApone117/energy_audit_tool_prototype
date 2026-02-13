@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run lint)",
+      "Bash(npm run build:*)",
+      "Bash(dir:*)",
+      "Bash(ls -la \"E:\\\\Learning\\\\Projects\\\\Audit_Tool_Scratch\\\\energy_tool\\\\components\\\\audit\"\" 2>/dev/null || dir \"E:LearningProjectsAudit_Tool_Scratchenergy_toolcomponentsaudit\"\")",
+      "Bash(xargs cat:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npm run dev:*)",
+      "Bash(timeout:*)",
+      "WebFetch(domain:localhost)",
+      "Bash(xargs:*)"
+    ]
+  }
+}

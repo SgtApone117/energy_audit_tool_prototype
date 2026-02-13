@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "UtilityBillRecord",
+  "description": "Single utility bill record: month range (Date), fuel type (Enum), usage, cost, demand_kw (electric only).",
+  "type": "object",
+  "required": ["id", "month_start", "month_end", "fuel_type"],
+  "properties": {
+    "id": { "type": "string", "description": "Unique record id" },
+    "month_start": {
+      "type": "string",
+      "format": "date",
+      "description": "First day of billing period (YYYY-MM-DD)"
+    },
+    "month_end": {
+      "type": "string",
+      "format": "date",
+      "description": "Last day of billing period (YYYY-MM-DD)"
+    },
+    "fuel_type": {
+      "type": "string",
+      "enum": ["electric", "natural_gas", "no_2_oil", "propane"],
+      "description": "Fuel type: Electric (kWh), Natural Gas (CCF), No. 2 Oil (Gal), Propane (Gal)"
+    },
+    "usage": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "description": "Usage in native units: kWh, CCF, or gallons"
+    },
+    "cost": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "description": "Cost in dollars"
+    },
+    "demand_kw": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "description": "Demand in kW (electric only)"
+    }
+  }
+}

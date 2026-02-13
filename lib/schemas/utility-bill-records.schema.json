@@ -1,0 +1,7 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "UtilityBillRecords",
+  "description": "List of monthly utility records for the Utility Bill module.",
+  "type": "array",
+  "items": { "$ref": "./utility-bill-record.schema.json" }
+}
